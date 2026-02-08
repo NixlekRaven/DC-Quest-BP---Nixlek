@@ -1,0 +1,4 @@
+C:\Users\nixle\source\repos\Discord Quest Bypass\Discord Quest Bypass\obj\Debug\net8.0\Discord Quest Bypass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nixle\source\repos\Discord Quest Bypass\Discord Quest Bypass\obj\Debug\net8.0\Discord Quest Bypass.AssemblyInfoInputs.cache
+C:\Users\nixle\source\repos\Discord Quest Bypass\Discord Quest Bypass\obj\Debug\net8.0\Discord Quest Bypass.AssemblyInfo.cs
+C:\Users\nixle\source\repos\Discord Quest Bypass\Discord Quest Bypass\obj\Debug\net8.0\Discord Quest Bypass.csproj.CoreCompileInputs.cache
