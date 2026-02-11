@@ -4,6 +4,11 @@ using System.Security.Cryptography;
 using System.Threading.Channels;
 using System;
 
+
+`````````````````````````````````````````````````````````````````````````````````
+`````````````````````COPY FROM BELLOW - delete window.$;`````````````````````````
+`````````````````````````````````````````````````````````````````````````````````
+
 delete window.$;
 let wpRequire = webpackChunkdiscord_app.push([[Symbol()], {}, r => r]);
 webpackChunkdiscord_app.pop();
@@ -377,4 +382,5 @@ if(quests.length === 0) {
 		}
 	}
 	doJob()
+
 }
