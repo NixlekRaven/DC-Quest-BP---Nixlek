@@ -1,4 +1,7 @@
-# DC-Quest-BP---Nixlek
+# Discord Quest Bypass
+
+##Updated on December 17, 2026.
+
 Here's how you can do every discord quest without doing anything, and it's completely safe.
 
 ⚠️Note⚠️
